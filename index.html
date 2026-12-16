@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <title>TECHZONE UZ — Texnologiyalar do‘koni</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN VA REGISTRATSIYA -->
+  <section id="authPage" class="auth-page">
+    <div class="auth-card">
+      <a class="logo" href="#">⚡ TECHZONE <span>UZ</span></a>
+      <p class="muted">Kelajak texnologiyalari shu yerda.</p>
+
+      <div class="tabs">
+        <button id="loginTab" class="tab active" type="button">Kirish</button>
+        <button id="registerTab" class="tab" type="button">Registratsiya</button>
+      </div>
+
+      <form id="authForm">
+        <label for="username">Login</label>
+        <input id="username" name="username" autocomplete="username"
+          placeholder="Login kiriting" minlength="3" maxlength="30" required>
+
+        <label for="password">Parol</label>
+        <input id="password" name="password" type="password"
+          autocomplete="current-password" placeholder="Parol kiriting"
+          minlength="5" required>
+
+        <button id="authSubmit" class="primary full" type="submit">
+          Kirish
+        </button>
+        <p id="authMessage" class="message" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="demo">
+        <p>Demo hisob</p>
+        <span>Login: <b>admin</b></span>
+        <span>Parol: <b>12345</b></span>
+      </div>
+      <p class="muted tiny">Yangi hisob yaratish uchun Registratsiyani bosing.</p>
+    </div>
+  </section>
+
+  <!-- ASOSIY DO‘KON -->
+  <div id="shopPage" class="hidden">
+    <header class="navbar">
+      <a class="logo" href="#">⚡ TECHZONE <span>UZ</span></a>
+      <nav>
+        <a href="#catalog">Katalog</a>
+        <a href="#cart">🛒 Savat <span id="cartCount">0</span></a>
+        <button id="logoutBtn" class="logout" type="button">Chiqish</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="eyebrow">YANGI AVLOD TEXNOLOGIYALARI</span>
+          <h1>Texnologiya olami <span>TECHZONE’da.</span></h1>
+          <p>Eng zamonaviy kompyuterlar, noutbuklar va smartfonlarni kashf eting.</p>
+          <a class="primary hero-btn" href="#catalog">Katalogni ko‘rish ↗</a>
+          <p class="welcome">Xush kelibsiz, <b id="welcomeName"></b>!</p>
+        </div>
+        <div class="hero-art">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-computer">🖥️</div>
+          <div class="hero-phone">📱</div>
+          <span class="hero-caption">YOUR NEXT LEVEL</span>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">TECHZONE COLLECTION</span>
+            <h2>Mahsulotlar katalogi</h2>
+          </div>
+          <span id="resultCount" class="muted"></span>
+        </div>
+
+        <input id="searchInput" class="search" type="search"
+          placeholder="🔍 Mahsulot nomini qidiring...">
+
+        <div class="filters">
+          <button class="filter active" data-category="Barchasi" type="button">Barchasi</button>
+          <button class="filter" data-category="Kompyuter" type="button">Kompyuterlar</button>
+          <button class="filter" data-category="Noutbuk" type="button">Noutbuklar</button>
+          <button class="filter" data-category="Telefon" type="button">Telefonlar</button>
+        </div>
+
+        <p class="photo-note">📸 Telefonlarda old ekran va orqa kamera rasmlari alohida ko‘rsatiladi.</p>
+        <div id="productGrid" class="product-grid"></div>
+        <p id="emptyMessage" class="muted hidden">Mahsulot topilmadi.</p>
+      </section>
+
+      <section id="cart" class="cart">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">SIZNING TANLOVINGIZ</span>
+            <h2>🛒 Savat</h2>
+          </div>
+        </div>
+        <div id="cartItems"></div>
+        <div class="cart-footer">
+          <p>Jami: <strong id="cartTotal">0 so‘m</strong></p>
+          <button id="clearCart" class="secondary" type="button">Savatni tozalash</button>
+        </div>
+        <p class="muted tiny">Demo versiya: haqiqiy buyurtma va to‘lov tizimi ulanmagan.</p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="logo" href="#">⚡ TECHZONE <span>UZ</span></a>
+      <p>Kompyuterlar • Noutbuklar • Smartfonlar</p>
+      <p class="muted tiny">© 2026 TECHZONE UZ</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
